@@ -1,0 +1,111 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f2f2f2;
+    padding: 20px;
+    color: #333;
+}
+
+.quora {
+    color: #b92b27;
+    font-size: 42px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+
+.post {
+    background-color: #ffffff;
+    padding: 18px 22px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+}
+
+.username {
+    color: #1a73e8;
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.content {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+
+a {
+    text-decoration: none;
+    color: #1a73e8;
+    font-size: 14px;
+    margin-right: 12px;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+body > a:last-of-type {
+    display: inline-block;
+    margin-top: 25px;
+    background-color: #1a73e8;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 6px;
+}
+
+body > a:last-of-type:hover {
+    background-color: #1558b0;
+}
+
+form {
+    margin-top: 15px;
+}
+
+input[type="text"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    font-size: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+textarea {
+    resize: vertical;
+}
+
+input[type="submit"],
+button {
+    background-color: #b92b27;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+input[type="submit"]:hover,
+button:hover {
+    background-color: #9e211d;
+}
+
+form[action*="DELETE"] {
+    display: inline;
+}
+
+h3 {
+    margin-bottom: 10px;
+}
+
+p {
+    margin-bottom: 10px;
+}
